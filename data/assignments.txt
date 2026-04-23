@@ -1,0 +1,11 @@
+Name|CourseCode|Deadline|Marks
+Data Structures Lab 1|UECS2083|2|25
+Algorithm Analysis Assignment|UECS2083|1|30
+OOP Mini Project Report|UECS2453|3|20
+Database Design Assignment|UCCD2044|2|40
+Operating Systems Quiz|UECS2033|1|20
+Networking Lab Report|UEME2123|3|15
+Software Engineering Case Study|UECS2453|4|35
+Computer Architecture Tutorial|UECS2033|2|10
+Web Development Practical|UCCD2044|5|45
+Data Structures Lab 2|UECS2083|3|25
